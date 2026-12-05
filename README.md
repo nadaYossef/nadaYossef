@@ -1,13 +1,19 @@
-# Hi, I’m Nada Youssef
+# Hi, I'm Nada Youssef
 
-I’m a data scientist based in Alexandria, Egypt. I build predictive models and data pipelines with Python, SQL, and Spark.
+Data analyst and data engineer in Alexandria, Egypt. I turn messy operational data into tables people can trust and dashboards people act on, using SQL and PL/SQL, Power BI, Python, dbt and Spark.
+
+At e& Egypt I built the department's first Power BI SLA dashboard on 1.5 million tickets pulled from a live Oracle CRM.
 
 ## Selected projects
 
-- [Kaggle EV Purchase Prediction](https://github.com/nadaYossef/playground-s6-e9) — Ranked 78th out of 3,575 teams (top 2.2%) in Kaggle Playground Series S6E9.
-- [Olist Decision Portfolio](https://github.com/nadaYossef/olist-decision-portfolio) — Analyzed delivery delays and low ratings with Python, SQL, and DuckDB, then presented recommendations in Excel and PowerPoint.
-- [Capacity Planning Case Study](https://github.com/nadaYossef/capacity-planning-case-study) — Used Excel to compare planned and actual delivery capacity and propose Week 9 adjustments.
-- [Flight Operations Warehouse](https://github.com/nadaYossef/flight-operations-warehouse) — Built an incremental flight warehouse with Python, Spark, Docker, and DuckDB, with a star schema and replay checks.
-- [Linear Programming Solver](https://github.com/nadaYossef/Linear-Programming-Problem) — Built an interactive Streamlit solver that visualizes feasible regions and walks through simplex iterations.
+| Project | The question | Stack |
+|---|---|---|
+| [Open Payments governance](https://github.com/nadaYossef/open-payments-governance) | Can 16M payment records be made trustworthy and safe to share? Reconciles to CMS's $3.92B total. | dbt, Great Expectations, Splink, Presidio, OpenLineage |
+| [Wikipedia trend pipeline](https://github.com/nadaYossef/wikipedia-trend-pipeline) | Do edit bursts predict reader spikes? (No: 0 of 37.) | Kafka, Spark, Airflow, Terraform, BigQuery, dbt |
+| [Flight operations warehouse](https://github.com/nadaYossef/flight-operations-warehouse) | Which carrier-route pairs are reliably late? Incremental loads with replay and rollback checks. | Python, Spark, Docker, DuckDB |
+| [Olist decision portfolio](https://github.com/nadaYossef/olist-decision-portfolio) | Which delivery lanes should operations investigate first? | Python, DuckDB SQL, Excel, PowerPoint |
+| [Airline capacity dashboard](https://github.com/nadaYossef/airline-capacity-excel-dashboard) | Did routes lose passengers because demand fell or seats were cut? | Excel, Power Query, VBA |
+| [Kaggle Playground S6E9](https://github.com/nadaYossef/playground-s6-e9) | EV purchase prediction: 78th of 3,575 teams (top 2.2%). | LightGBM, XGBoost, stacking |
+| [Capacity planning case study](https://github.com/nadaYossef/capacity-planning-case-study) | Where should delivery capacity move in Week 9? | Excel |
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/nada-youssef-b33066243)
+[LinkedIn](https://www.linkedin.com/in/nada-youssef-b33066243)

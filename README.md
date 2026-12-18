@@ -8,6 +8,7 @@ At a major Egyptian telecom operator I built the department's first Power BI SLA
 
 | Project | The question | Stack |
 |---|---|---|
+| [NYC 311 contact-centre analytics](https://github.com/nadaYossef/nyc-311-contact-centre-analytics) | How many agents does a city 311 line need each hour, and where do callers wait longest? Forecast, Erlang C staffing and interpreter-line scorecard on 106M real calls. | Python, SQL Server (T-SQL), DuckDB, Erlang C |
 | [Open Payments governance](https://github.com/nadaYossef/open-payments-governance) | Can 16M payment records be made trustworthy and safe to share? Reconciles to CMS's $3.92B total. | dbt, Great Expectations, Splink, Presidio, OpenLineage |
 | [Wikipedia trend pipeline](https://github.com/nadaYossef/wikipedia-trend-pipeline) | Do edit bursts predict reader spikes? (No: 0 of 37.) | Kafka, Spark, Airflow, Terraform, BigQuery, dbt |
 | [Flight operations warehouse](https://github.com/nadaYossef/flight-operations-warehouse) | Which carrier-route pairs are reliably late? Incremental loads with replay and rollback checks. | Python, Spark, Docker, DuckDB |

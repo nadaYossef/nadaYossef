@@ -2,7 +2,7 @@
 
 Data analyst and data engineer in Alexandria, Egypt. I turn messy operational data into tables people can trust and dashboards people act on, using SQL and PL/SQL, Power BI, Python, dbt and Spark.
 
-At e& Egypt I built the department's first Power BI SLA dashboard on 1.5 million tickets pulled from a live Oracle CRM.
+At a major Egyptian telecom operator I built the department's first Power BI SLA dashboard on 1.5 million tickets pulled from a live Oracle CRM.
 
 ## Selected projects
 
